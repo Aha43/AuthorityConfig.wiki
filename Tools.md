@@ -16,6 +16,10 @@
 
 **Visual Studio Code** : PowerShell coding
 
+**IIS** : Web server
+
+**Postman** : Testing av tjeneste
+
 **Windows Terminal** : Doing cli stuff including running PowerShell scripts / functions and Git commands
 
 **Git** : Version controll
