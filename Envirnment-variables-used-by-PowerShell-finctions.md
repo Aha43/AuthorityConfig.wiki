@@ -1,0 +1,1 @@
+**AuthorityConfigAddress** : Uri to the api service
